@@ -1,26 +1,120 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Simple Site</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <nav>
-      <a href="#hero">Home</a>
-      <a href="#about">About</a>
-    </nav>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Static — Multifile Version</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page" id="app">
+    <header>
+      <div class="brand">
+        <div class="logo">SS</div>
+        <div>
+          <div style="font-weight:700">Simple Static</div>
+          <div class="small muted">Multi‑file demo site</div>
+        </div>
+      </div>
 
-    <section id="hero">
-      <h1>Welcome to My Website</h1>
-    </section>
+      <nav>
+        <div class="nav-links">
+          <a href="#features" class="muted">Features</a>
+          <a href="#gallery" class="muted">Gallery</a>
+          <a href="#contact" class="muted">Contact</a>
+        </div>
 
-    <section id="about">
-      <h2>About</h2>
-      <p>This is a simple multi-file website ready to deploy.</p>
-    </section>
+        <button class="ghost mobile-only" id="menuBtn">Menu</button>
+        <button class="btn" id="themeToggle" title="Toggle theme">Toggle Theme</button>
+      </nav>
+    </header>
 
-    <script src="script.js"></script>
-  </body>
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Deployable static site — multi‑file edition.</h1>
+          <p class="lead">HTML, CSS and JS separated for cleanliness. Fully deployable to GitHub Pages, Netlify, Vercel and more.</p>
+
+          <div style="margin-top:18px;display:flex;gap:10px;align-items:center">
+            <a class="btn" href="#contact">Get started</a>
+            <button class="ghost" id="copyMail">Copy email</button>
+          </div>
+
+          <div style="margin-top:18px" class="muted small">Theme preference saved in localStorage.</div>
+
+          <div class="features" id="features">
+            <div class="feature card">
+              <strong>Fast</strong>
+              <h3>Optimized for static hosting</h3>
+              <p class="muted small">Separate files keep things tidy and cacheable.</p>
+            </div>
+            <div class="feature card">
+              <strong>Accessible</strong>
+              <h3>Keyboard & screen friendly</h3>
+              <p class="muted small">Clean semantic HTML throughout.</p>
+            </div>
+            <div class="feature card">
+              <strong>Portable</strong>
+              <h3>Works everywhere</h3>
+              <p class="muted small">Upload to any static host.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h3 style="margin-top:0">Quick facts</h3>
+            <p class="muted small">Static, client-only features. No server required.</p>
+            <dl style="margin-top:12px" class="small muted">
+              <div><strong>Files:</strong> index.html, styles.css, script.js</div>
+              <div><strong>Deploy:</strong> GitHub Pages / Netlify</div>
+              <div><strong>License:</strong> MIT — edit freely</div>
+            </dl>
+          </div>
+        </aside>
+      </section>
+
+      <section id="gallery">
+        <h2 style="margin-top:30px">Gallery</h2>
+        <div class="gallery card" style="padding:12px">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=800&q=60" alt="Mountain">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1549880338-65ddcdfd017b?auto=format&fit=crop&w=800&q=60" alt="Lake">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="Forest">
+        </div>
+      </section>
+
+      <section id="contact" class="contact-wrap">
+        <div class="card">
+          <h2>Contact</h2>
+          <p class="muted small">Form is client-side only. Connect it to any backend or Netlify Function.</p>
+
+          <form id="contactForm" novalidate>
+            <label class="small">Name<input id="name" type="text" placeholder="Your name" required></label>
+            <label class="small">Email<input id="email" type="email" placeholder="you@example.com" required></label>
+            <label class="small">Message<textarea id="message" placeholder="How can we help?" required></textarea></label>
+            <div style="display:flex;gap:8px;align-items:center">
+              <button type="submit" class="btn">Send</button>
+              <div id="status" class="muted small"></div>
+            </div>
+          </form>
+        </div>
+
+        <aside class="card">
+          <h3 style="margin-top:0">Contact info</h3>
+          <div class="muted small">Email: <span class="copy" id="emailText">hello@example.com</span></div>
+          <div style="margin-top:10px" class="muted small">Phone: +91 70000 00000</div>
+          <div style="margin-top:18px" class="muted small">Drop these three files into a folder and publish.</div>
+        </aside>
+      </section>
+
+    </main>
+
+    <footer>
+      <div class="muted small">© Simple Static — multifile</div>
+      <div class="muted small">Made with ❤️</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>
