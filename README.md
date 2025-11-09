@@ -1,1 +1,3 @@
-static file for testing out something
+site hosted on 
+
+https://web-ad-doc.netlify.app/
